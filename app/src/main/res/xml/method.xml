@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<input-method xmlns:android="http://schemas.android.com/apk/res/android"
+    android:settingsActivity="com.wordlight.android.ui.SettingsActivity"
+    android:icon="@drawable/ic_keyboard"
+    android:isDefault="false">
+    <subtype
+        android:label="@string/subtype_japanese"
+        android:languageTag="ja"
+        android:imeSubtypeLocale="ja"
+        android:imeSubtypeMode="keyboard" />
+    <subtype
+        android:label="@string/subtype_english"
+        android:languageTag="en"
+        android:imeSubtypeLocale="en_US"
+        android:imeSubtypeMode="keyboard" />
+</input-method>

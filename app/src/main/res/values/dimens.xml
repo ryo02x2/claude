@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Keyboard dimensions -->
+    <dimen name="keyboard_height_default">240dp</dimen>
+    <dimen name="keyboard_height_min">180dp</dimen>
+    <dimen name="keyboard_height_max">320dp</dimen>
+
+    <!-- Key dimensions -->
+    <dimen name="key_height">48dp</dimen>
+    <dimen name="key_margin">2dp</dimen>
+    <dimen name="key_corner_radius">6dp</dimen>
+    <dimen name="key_text_size">20sp</dimen>
+    <dimen name="key_text_size_small">14sp</dimen>
+
+    <!-- Toolbar dimensions -->
+    <dimen name="toolbar_height">44dp</dimen>
+    <dimen name="toolbar_icon_size">24dp</dimen>
+    <dimen name="toolbar_padding">8dp</dimen>
+
+    <!-- Browser panel dimensions -->
+    <dimen name="browser_panel_height">200dp</dimen>
+    <dimen name="browser_search_bar_height">44dp</dimen>
+
+    <!-- Notepad panel dimensions -->
+    <dimen name="notepad_panel_height">200dp</dimen>
+
+    <!-- General spacing -->
+    <dimen name="spacing_small">4dp</dimen>
+    <dimen name="spacing_medium">8dp</dimen>
+    <dimen name="spacing_large">16dp</dimen>
+    <dimen name="spacing_xlarge">24dp</dimen>
+</resources>

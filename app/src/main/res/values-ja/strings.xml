@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ワードライト</string>
+    <string name="keyboard_name">ワードライトキーボード</string>
+    <string name="settings_title">設定</string>
+
+    <!-- Keyboard subtypes -->
+    <string name="subtype_japanese">日本語</string>
+    <string name="subtype_english">英語</string>
+
+    <!-- Main screen -->
+    <string name="welcome_title">ワードライトへようこそ</string>
+    <string name="welcome_description">ブラウザとメモ帳を内蔵したキーボード</string>
+    <string name="enable_keyboard">キーボードを有効にする</string>
+    <string name="select_keyboard">キーボードを選択</string>
+    <string name="keyboard_enabled">キーボードは有効です</string>
+    <string name="keyboard_not_enabled">キーボードはまだ有効になっていません</string>
+
+    <!-- Settings -->
+    <string name="keyboard_height">キーボードの高さ</string>
+    <string name="keyboard_height_description">キーボードサイズを調整（mm）</string>
+    <string name="vibration">バイブレーション</string>
+    <string name="vibration_description">キー押下時に振動</string>
+    <string name="sound">サウンド</string>
+    <string name="sound_description">キー押下時に音を再生</string>
+    <string name="theme">テーマ</string>
+    <string name="theme_description">キーボードのテーマを選択</string>
+    <string name="theme_light">ライト</string>
+    <string name="theme_dark">ダーク</string>
+    <string name="theme_system">システム</string>
+
+    <!-- Browser -->
+    <string name="browser_title">ブラウザ</string>
+    <string name="search_hint">検索またはURLを入力</string>
+    <string name="search_google">Googleで検索</string>
+    <string name="search_wikipedia">Wikipediaで検索</string>
+
+    <!-- Notepad -->
+    <string name="notepad_title">メモ帳</string>
+    <string name="notepad_hint">ここにメモを書いてください...</string>
+    <string name="save">保存</string>
+    <string name="clear">クリア</string>
+    <string name="paste_to_input">入力欄に貼り付け</string>
+
+    <!-- Keyboard keys -->
+    <string name="key_space">スペース</string>
+    <string name="key_return">改行</string>
+    <string name="key_delete">削除</string>
+    <string name="key_shift">シフト</string>
+    <string name="key_symbols">123</string>
+    <string name="key_abc">ABC</string>
+    <string name="key_kana">かな</string>
+    <string name="key_romaji">A</string>
+
+    <!-- Toolbar -->
+    <string name="toolbar_browser">ブラウザ</string>
+    <string name="toolbar_notepad">メモ帳</string>
+    <string name="toolbar_settings">設定</string>
+    <string name="toolbar_close">閉じる</string>
+</resources>

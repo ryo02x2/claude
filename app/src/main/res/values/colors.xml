@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary colors -->
+    <color name="primary">#1976D2</color>
+    <color name="primary_variant">#1565C0</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <!-- Secondary colors -->
+    <color name="secondary">#FF9800</color>
+    <color name="secondary_variant">#F57C00</color>
+    <color name="on_secondary">#000000</color>
+
+    <!-- Background colors -->
+    <color name="background">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="on_background">#000000</color>
+    <color name="on_surface">#000000</color>
+
+    <!-- Error colors -->
+    <color name="error">#B00020</color>
+    <color name="on_error">#FFFFFF</color>
+
+    <!-- Keyboard colors - Light theme -->
+    <color name="keyboard_background_light">#ECEFF1</color>
+    <color name="key_background_light">#FFFFFF</color>
+    <color name="key_text_light">#212121</color>
+    <color name="key_pressed_light">#CFD8DC</color>
+    <color name="special_key_background_light">#B0BEC5</color>
+
+    <!-- Keyboard colors - Dark theme -->
+    <color name="keyboard_background_dark">#263238</color>
+    <color name="key_background_dark">#37474F</color>
+    <color name="key_text_dark">#FFFFFF</color>
+    <color name="key_pressed_dark">#455A64</color>
+    <color name="special_key_background_dark">#546E7A</color>
+
+    <!-- Toolbar colors -->
+    <color name="toolbar_background">#F5F5F5</color>
+    <color name="toolbar_icon">#757575</color>
+    <color name="toolbar_icon_active">#1976D2</color>
+</resources>

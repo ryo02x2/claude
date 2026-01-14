@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.WordLight" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.WordLight.Keyboard">
+        <item name="android:background">@color/keyboard_background_light</item>
+    </style>
+
+    <style name="KeyStyle">
+        <item name="android:background">@drawable/key_background</item>
+        <item name="android:textColor">@color/key_text_light</item>
+        <item name="android:textSize">@dimen/key_text_size</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="KeyStyle.Special">
+        <item name="android:background">@drawable/special_key_background</item>
+        <item name="android:textSize">@dimen/key_text_size_small</item>
+    </style>
+</resources>
